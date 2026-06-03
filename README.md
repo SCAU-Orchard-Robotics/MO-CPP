@@ -4,11 +4,11 @@ This repository provides a lightweight public package for reproducing the select
 
 Included figure pipelines:
 
-- `Fig. 6`: Comparison of the coverage methods on representative synthetic blockage scenarios.
-- `Fig. 9`: Representative synthetic blockage scenarios with `PSC + A*` and `MO-CPP` recovery results.
-- `Fig. 10`: MO-CPP recovery variants in representative blockage scenarios.
+- `Fig. 1`: Comparison of the coverage methods on representative synthetic blockage scenarios.
+- `Fig. 2`: Representative synthetic blockage scenarios with `PSC + A*` and `MO-CPP` recovery results.
+- `Fig. 3`: MO-CPP recovery variants in representative blockage scenarios.
 
-The full private experiment workspace, point-cloud data, field-test logs, and manuscript files are not included.
+The full experiment workspace, point-cloud data, field-test logs, and manuscript files will be uploaded gradually.
 
 ## Repository Layout
 
@@ -21,15 +21,15 @@ The full private experiment workspace, point-cloud data, field-test logs, and ma
 |   `-- CCP+MO_Astar/
 |       `-- coverage_planner_ma_v3.py
 |-- figures/
-|   |-- fig6/
-|   |-- fig9/
-|   `-- fig10/
+|   |-- fig1/
+|   |-- fig2/
+|   `-- fig3/
 |-- raw_results/
 |-- scripts/
-|   |-- render_fig6.py
-|   |-- render_fig9.py
-|   |-- render_fig10.py
-|   `-- run_rq4_ablation.py
+|   |-- render_fig1.py
+|   |-- render_fig2.py
+|   |-- render_fig3.py
+|   `-- run_ablation.py
 |-- tables/
 |-- metrics.py
 |-- mo_cpp_experiment_runner.py
@@ -54,26 +54,6 @@ Run all figure pipelines:
 ```bash
 python run_all.py
 ```
-
-Generated outputs:
-
-- `figures/fig6/fig6_coverage_methods.png`
-- `figures/fig6/cases/*_comparison.png`
-- `figures/fig9/fig9_representative_scenarios.png`
-- `raw_results/fig9_comparison/fig9_psc_mocpp_results.csv`
-- `figures/fig10/rq4_ablation/*_rq4_ablation.png`
-- `raw_results/rq4_ablation/rq4_ablation_raw.csv`
-- `tables/table5/table5_rq4_ablation.csv`
-
-Run individual figure pipelines:
-
-```bash
-python scripts/render_fig6.py
-python scripts/render_fig9.py
-python scripts/render_fig10.py
-```
-
-`Fig. 9` uses one row per representative blockage case. Each row shows the original scenario, the `PSC + A*` result, and the `MO-CPP` result.
 
 ## Map Encoding
 
