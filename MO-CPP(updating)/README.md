@@ -1,9 +1,6 @@
-# MO-CPP Figure Reproduction Package
+# MO-CPP
 
-This public package reproduces three selected MO-CPP experiments only. It is a
-small, self-contained release and is not the full private research workspace.
-The public interface generates paper figures only; numerical values required
-for labels are computed in memory and are not exported as result tables.
+This public package reproduces selected MO-CPP experiments.
 
 ## Environment
 
@@ -98,11 +95,6 @@ Grid values have the following meanings:
 - `2`: robot start cell
 - `8`: movable obstacle
 
-## Tests And Release Verification
-
-Run tests without creating bytecode or a pytest cache so the release tree can
-be verified afterward.
-
 Windows PowerShell:
 
 ```powershell
@@ -122,29 +114,3 @@ PYTHONDONTWRITEBYTECODE=1 python -m pytest -p no":"cacheprovider
 Both forms set `PYTHONDONTWRITEBYTECODE=1` and pass pytest's cacheprovider
 disable selector without creating bytecode or pytest cache files.
 
-Verify that the release tree exactly matches the manifest and passes the public
-content checks:
-
-```bash
-python scripts/verify_release.py --root . --manifest release_manifest.txt
-```
-
-For a release ZIP, entries must match `release_manifest.txt` exactly at the ZIP
-root, without a wrapping directory, and must be byte-identical to the reviewed
-source tree. From the directory containing both `github_release_mocpp` and
-`github_release_mocpp_images_only.zip`, verify the ZIP and canonical
-environment together:
-
-```powershell
-python github_release_mocpp/scripts/verify_release.py --root github_release_mocpp --manifest release_manifest.txt --zip github_release_mocpp_images_only.zip --canonical
-```
-
-The command is also portable to POSIX shells as written. The `--canonical`
-check validates Windows 10 or 11, Python 3.12.5, Matplotlib 3.9.2, NumPy 2.1.2,
-Pillow 10.4.0, and pytest 9.0.1. Omit `--canonical` for ZIP-only verification,
-or omit `--zip` and its path for the canonical environment check.
-
-## Scope Exclusions
-
-This public package excludes raw result tables, point clouds, field logs, full
-benchmark batches, manuscript files, and unrelated figures.
