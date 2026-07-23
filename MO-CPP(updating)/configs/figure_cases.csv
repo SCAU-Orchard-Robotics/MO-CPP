@@ -1,0 +1,6 @@
+map_id,scenario_label,used_in_fig6,used_in_fig9,used_in_fig10,notes
+A1,without complete regional isolation,true,false,false,coverage-method comparison case
+A4,region-separated blockage structure,true,false,false,coverage-method comparison case
+A2,narrow corridor,false,true,true,representative blockage scenario
+A3,consecutive obstacles,false,true,true,representative blockage scenario
+A5,dual-side obstacles,false,true,true,representative blockage scenario

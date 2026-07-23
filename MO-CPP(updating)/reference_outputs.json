@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "png_outputs": [
+    {
+      "path": "figures/fig6/fig6_coverage_methods.png",
+      "width": 4400,
+      "height": 2023,
+      "sha256": "5e342eb0205bd2fcd67c8eaeebaaf693fe14eca608ffb4aa719f9f744816cdb8"
+    },
+    {
+      "path": "figures/fig6/cases/A1_comparison.png",
+      "width": 9240,
+      "height": 1320,
+      "sha256": "f7ed2f907254e370a054fe1f52816821cf386d2936ca2461ebecd8f25273612a"
+    },
+    {
+      "path": "figures/fig6/cases/A4_comparison.png",
+      "width": 9240,
+      "height": 1320,
+      "sha256": "b91a24c40c6df7dd087870c3ea8f2fc2b2875886b113faaafde37f4f95729534"
+    },
+    {
+      "path": "figures/fig9/fig9_representative_scenarios.png",
+      "width": 3215,
+      "height": 2885,
+      "sha256": "cf294ecf8bb79a56a0007058bf359af00fe3328c19c2854db641585b05b398da"
+    },
+    {
+      "path": "figures/fig10/rq4_ablation/A2_rq4_ablation.png",
+      "width": 6600,
+      "height": 1320,
+      "sha256": "3e7edf6ec4300f7ed4be26fd72c01a7cd1ce653b3343a998e7074e3992b4c146"
+    },
+    {
+      "path": "figures/fig10/rq4_ablation/A3_rq4_ablation.png",
+      "width": 6600,
+      "height": 1320,
+      "sha256": "f11136ed168a0f788859f1b0399ba6a45a06b57c8befbf2d8cb25a201a74765e"
+    },
+    {
+      "path": "figures/fig10/rq4_ablation/A5_rq4_ablation.png",
+      "width": 6600,
+      "height": 1320,
+      "sha256": "d7706b0c6a7959e74187a2547027e3a4e6306374cdf146fb382183ca570ddacf"
+    }
+  ]
+}
